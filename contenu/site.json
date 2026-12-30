@@ -1,0 +1,12 @@
+{
+  "prenom": "Alessio",
+  "nom": "Mangiullo",
+  "email": "mangiulloalessio18.7@gmail.com",
+  "accroche": "Bienvenue sur le portfolio d'",
+  "contact": "Une question ou un projet ? Écrivez-moi par e-mail.",
+  "description": "Bienvenue sur le portfolio d'Alessio Mangiullo : projets Eracom et projets d'entreprise.",
+  "categories": {
+    "eracom": { "titre": "Projets Eracom", "menu": "Eracom", "description": "Les projets réalisés pendant ma formation à l'Eracom." },
+    "entreprise": { "titre": "Projets entreprise", "menu": "Entreprise", "description": "Les projets réalisés en entreprise." }
+  }
+}

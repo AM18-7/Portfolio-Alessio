@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "exposition",
+    "titre": "Exposition",
+    "type": "Projet 3D",
+    "annee": "2026",
+    "categorie": "eracom",
+    "image": "exposition-1.jpeg",
+    "galerie": [
+      "exposition-2.jpg",
+      "exposition-3.jpg",
+      "exposition-4.jpg",
+      "exposition-5.jpg",
+      "exposition-6.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "1shot3moods",
+    "titre": "1shot3moods",
+    "type": "Projet 3D",
+    "annee": "2026",
+    "categorie": "eracom",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "cours-interentreprise-3d",
+    "titre": "Cours interentreprise 3D",
+    "type": "Projet 3D",
+    "annee": "2025",
+    "categorie": "eracom",
+    "image": "cours-interentreprise-3d-1.jpg",
+    "galerie": [
+      "cours-interentreprise-3d-2.png",
+      "cours-interentreprise-3d-3.png",
+      "cours-interentreprise-3d-4.png"
+    ],
+    "videos": [
+      {
+        "fichier": "cours-interentreprise-3d-1.mp4",
+        "apercu": "cours-interentreprise-3d-1.jpg"
+      }
+    ],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "site-web-one-pager",
+    "titre": "Site web one pager",
+    "type": "Site web",
+    "annee": "2025",
+    "categorie": "eracom",
+    "image": "site-web-one-pager-1.jpg",
+    "galerie": [],
+    "videos": [
+      {
+        "fichier": "site-web-one-pager-1.mp4",
+        "apercu": "site-web-one-pager-1.jpg"
+      }
+    ],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "poster-interactif",
+    "titre": "Poster interactif",
+    "type": "Poster",
+    "annee": "2025",
+    "categorie": "eracom",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "mockup2code",
+    "titre": "Mockup2code",
+    "type": "Site web",
+    "annee": "2025",
+    "categorie": "eracom",
+    "image": "mockup2code-1.jpeg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "animation-logo-ac-milan",
+    "titre": "Animation logo AC Milan",
+    "type": "Animation",
+    "annee": "2024",
+    "categorie": "eracom",
+    "image": "animation-logo-ac-milan-1.jpg",
+    "galerie": [],
+    "videos": [
+      {
+        "fichier": "animation-logo-ac-milan-1.mp4",
+        "apercu": "animation-logo-ac-milan-1.jpg"
+      }
+    ],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "photos-nature-morte",
+    "titre": "Photos nature morte",
+    "type": "Photographie",
+    "annee": "2024",
+    "categorie": "eracom",
+    "image": "photos-nature-morte-1.jpeg",
+    "galerie": [
+      "photos-nature-morte-2.jpeg",
+      "photos-nature-morte-3.jpeg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "photos-packshot",
+    "titre": "Photos packshot",
+    "type": "Photographie",
+    "annee": "2024",
+    "categorie": "eracom",
+    "image": "photos-packshot-1.jpeg",
+    "galerie": [
+      "photos-packshot-2.jpeg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "montage-video",
+    "titre": "Montage vidéo",
+    "type": "Vidéo",
+    "annee": "2023",
+    "categorie": "eracom",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "portrait-fleurs",
+    "titre": "Portrait fleurs",
+    "type": "Photographie",
+    "annee": "2023",
+    "categorie": "eracom",
+    "image": "portrait-fleurs-1.jpeg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "site-web-zinema",
+    "titre": "Site web Zinema",
+    "type": "Site web",
+    "annee": "2023",
+    "categorie": "eracom",
+    "image": "site-web-zinema-1.jpg",
+    "galerie": [
+      "site-web-zinema-2.jpg",
+      "site-web-zinema-3.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "app-swiss-land-art",
+    "titre": "App Swiss Land Art",
+    "type": "Application",
+    "annee": "2023",
+    "categorie": "eracom",
+    "image": "app-swiss-land-art-1.jpg",
+    "galerie": [
+      "app-swiss-land-art-2.png",
+      "app-swiss-land-art-3.jpg",
+      "app-swiss-land-art-4.jpg",
+      "app-swiss-land-art-5.jpg",
+      "app-swiss-land-art-6.jpg",
+      "app-swiss-land-art-7.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "formulaire-quiz-forum-hes",
+    "titre": "Formulaire quiz Forum HES",
+    "type": "Formulaire",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "signaletique-textura-totem-et-banniere-crissier",
+    "titre": "Signalétique Textura : Totem et bannière Crissier",
+    "type": "Signalétique",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "signaletique-accueil-demarche-lion-d-or",
+    "titre": "Signalétique accueil Démarche Lion d'Or",
+    "type": "Signalétique",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "affiches-spectacles-scenicprod-2007-2026",
+    "titre": "Affiches Spectacles ScenicProd 2007-2026",
+    "type": "Affiche",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "capsule-video-coulisse-de-scenicprod",
+    "titre": "Capsule vidéo : Coulisse de ScenicProd",
+    "type": "Vidéo",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "certificat-pour-les-formations-riseup",
+    "titre": "Certificat pour les formations RiseUp",
+    "type": "Print",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "certificat-pour-les-formations-riseup-1.jpg",
+    "galerie": [
+      "certificat-pour-les-formations-riseup-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "carte-de-voeux-2025",
+    "titre": "Carte de vœux 2025",
+    "type": "Carte de vœux",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "site-web-scenicprod",
+    "titre": "Site Web ScenicProd",
+    "type": "Site web",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "site-web-scenicprod-1.jpg",
+    "galerie": [
+      "site-web-scenicprod-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photo-masterclass-ehl-a-l-union",
+    "titre": "Session photo Masterclass EHL à l'Union",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "session-photo-masterclass-ehl-a-l-union-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "video-star3",
+    "titre": "Vidéo Star3",
+    "type": "Vidéo",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "teaser-video-star3",
+    "titre": "Teaser Vidéo Star3",
+    "type": "Vidéo",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "teaser-video-star3-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photo-lancement-court-circuit-2025",
+    "titre": "Session photo lancement Court-Circuit 2025",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "session-photo-lancement-court-circuit-2025-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "interview-job-coach-marie-gottignies",
+    "titre": "Interview Job Coach Marie Gottignies",
+    "type": "Interview",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photos-atelier-arts-martiaux",
+    "titre": "Session photos Atelier Arts Martiaux",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "session-photos-atelier-arts-martiaux-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "roll-up-semolac",
+    "titre": "Roll-up SemoLac",
+    "type": "Signalétique",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "roll-up-semolac-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photo-masterclass-a-l-union-juin",
+    "titre": "Session photo Masterclass à l'Union Juin",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "session-photo-masterclass-a-l-union-juin-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "shooting-photo-velos-styyle",
+    "titre": "Shooting photo vélos Styyle",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "shooting-photo-velos-styyle-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "photos-collaborateurs-demarche-juillet-2025",
+    "titre": "Photos collaborateurs Démarche Juillet 2025",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "capsule-video-marion-demierre",
+    "titre": "Capsule vidéo Marion Demierre",
+    "type": "Vidéo",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "carte-de-voeux-2026",
+    "titre": "Carte de vœux 2026",
+    "type": "Carte de vœux",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "site-web-projet",
+    "titre": "Site Web ProJet",
+    "type": "Site web",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "affichage-sga-masterclass-olivier-lejeune-2025",
+    "titre": "Affichage SGA - Masterclass Olivier Lejeune 2025",
+    "type": "Affiche",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "mediatheque-immich",
+    "titre": "Médiathèque Immich",
+    "type": "Outil interne",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "capsules-videos-du-conseil-de-direction",
+    "titre": "Capsules vidéos du conseil de direction",
+    "type": "Vidéo",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photo-mesure-360-gamification",
+    "titre": "Session photo - Mesure 360 : Gamification",
+    "type": "Photographie",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "jubile-de-karen-ohnmacht",
+    "titre": "Jubilé de Karen Ohnmacht",
+    "type": "Événement",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "concept-5-ans-union",
+    "titre": "Concept 5 Ans Union",
+    "type": "Concept",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "concept-5-ans-union-1.jpg",
+    "galerie": [
+      "concept-5-ans-union-2.jpg",
+      "concept-5-ans-union-3.jpg",
+      "concept-5-ans-union-4.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "leporello-lmmt-textura",
+    "titre": "Leporello LMMT Textura",
+    "type": "Dépliant",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "leporello-lmmt-textura-1.jpg",
+    "galerie": [
+      "leporello-lmmt-textura-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "leporello-lmmt-eco-home",
+    "titre": "Leporello LMMT Eco & Home",
+    "type": "Dépliant",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "leporello-lmmt-eco-home-1.jpg",
+    "galerie": [
+      "leporello-lmmt-eco-home-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "clips-bonnes-pratiques",
+    "titre": "Clips bonnes pratiques",
+    "type": "Vidéo",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "clips-bonnes-pratiques-1.jpg",
+    "galerie": [
+      "clips-bonnes-pratiques-2.jpg",
+      "clips-bonnes-pratiques-3.jpg",
+      "clips-bonnes-pratiques-4.jpg",
+      "clips-bonnes-pratiques-5.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "campagne-role",
+    "titre": "Campagne Rôle",
+    "type": "Campagne",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "campagne-role-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "charte-de-conduite-dfc",
+    "titre": "Charte de Conduite DFC",
+    "type": "Print",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "charte-de-conduite-dfc-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "flyer-offre-commerciale-b2b",
+    "titre": "Flyer Offre Commerciale B2B",
+    "type": "Flyer",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "flyer-permis-s",
+    "titre": "Flyer Permis S",
+    "type": "Flyer",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "flyer-permis-s-1.jpg",
+    "galerie": [
+      "flyer-permis-s-2.jpg",
+      "flyer-permis-s-3.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "signaletique-scenicprod",
+    "titre": "Signalétique ScenicProd",
+    "type": "Signalétique",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "signaletique-scenicprod-1.jpg",
+    "galerie": [
+      "signaletique-scenicprod-2.jpg",
+      "signaletique-scenicprod-3.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "interview-lucille-nicolier",
+    "titre": "Interview Lucille Nicolier",
+    "type": "Interview",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "interview-lucille-nicolier-1.jpg",
+    "galerie": [
+      "interview-lucille-nicolier-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "video-roles-les-specialistes",
+    "titre": "Vidéo rôles : Les Spécialistes",
+    "type": "Vidéo",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "video-roles-les-specialistes-1.jpg",
+    "galerie": [
+      "video-roles-les-specialistes-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "session-photo-masterclass-ehl-a-l-union-2024",
+    "titre": "Session photo Masterclass EHL à l'Union",
+    "type": "Photographie",
+    "annee": "2024",
+    "categorie": "entreprise",
+    "image": "session-photo-masterclass-ehl-a-l-union-2024-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "vente-vintage-chez-ateapic",
+    "titre": "Vente Vintage chez Ateapic",
+    "type": "Communication",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "vente-vintage-chez-ateapic-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "flyer-appel-aux-benevoles",
+    "titre": "Flyer Appel aux Bénévoles",
+    "type": "Flyer",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "flyer-appel-aux-benevoles-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "flyer-communes",
+    "titre": "Flyer Communes",
+    "type": "Flyer",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "flyer-communes-1.jpg",
+    "galerie": [
+      "flyer-communes-2.jpg"
+    ],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "flocage-vehicule-textura",
+    "titre": "Flocage Véhicule Textura",
+    "type": "Flocage",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "flocage-vehicule-textura-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "affiche-atelier-couture",
+    "titre": "Affiche Atelier Couture",
+    "type": "Affiche",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "affiche-atelier-couture-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "capsules-video-vac",
+    "titre": "Capsules Vidéo VAC",
+    "type": "Vidéo",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": null,
+    "galerie": [],
+    "videos": [],
+    "textes": [],
+    "roles": [],
+    "lien": null
+  }
+]
