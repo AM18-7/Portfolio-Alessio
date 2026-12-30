@@ -33,9 +33,14 @@
     "type": "Projet 3D",
     "annee": "2026",
     "categorie": "eracom",
-    "image": null,
+    "image": "1shot3moods-1.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "fichier": "1shot3moods-1.mp4",
+        "apercu": "1shot3moods-1.jpg"
+      }
+    ],
     "textes": [
       "Projet 3D construit autour de l’univers de la course, avec trois ambiances qui se suivent : la foule, le stress avant le départ et la vitesse.",
       "La consigne demandait de tout montrer en un seul plan. Le projet s’en écarte et préfère plusieurs plans, pour donner à chaque ambiance son propre rythme."
