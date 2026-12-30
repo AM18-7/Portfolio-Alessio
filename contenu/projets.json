@@ -478,8 +478,15 @@
     "type": "Site web",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
+    "image": "site-web-projet-1.jpg",
+    "galerie": [
+      "site-web-projet-2.jpg",
+      "site-web-projet-3.jpg",
+      "site-web-projet-4.jpg",
+      "site-web-projet-5.jpg",
+      "site-web-projet-6.jpg",
+      "site-web-projet-7.jpg"
+    ],
     "videos": [],
     "textes": [],
     "roles": [],
