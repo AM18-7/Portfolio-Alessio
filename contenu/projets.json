@@ -484,6 +484,25 @@
     "lien": null
   },
   {
+    "slug": "affiche-atelier-cuisine-vegetarienne",
+    "titre": "Affiche atelier cuisine végétarienne",
+    "type": "Affiche",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "affiche-atelier-cuisine-vegetarienne-1.jpg",
+    "galerie": [
+      "affiche-atelier-cuisine-vegetarienne-2.jpg",
+      "affiche-atelier-cuisine-vegetarienne-3.jpg"
+    ],
+    "videos": [],
+    "textes": [
+      "Affiche recto verso pour un atelier de cuisine végétarienne proposé par DFC (Démarche Formation-Conseil) à l’Hôtel-Restaurant l’Union, à Epalinges.",
+      "Au recto, une photo occupe les deux tiers de la page, au-dessus d’un bandeau jaune qui donne le thème et la date. Le verso présente le menu, les informations pratiques et un QR code pour s’inscrire."
+    ],
+    "roles": [],
+    "lien": null
+  },
+  {
     "slug": "mediatheque-immich",
     "titre": "Médiathèque Immich",
     "type": "Outil interne",
