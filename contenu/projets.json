@@ -823,6 +823,22 @@
     "lien": null
   },
   {
+    "slug": "leporello-lmmt-textura-2023",
+    "titre": "Leporello LMMT Textura 2023",
+    "type": "Dépliant",
+    "annee": "2023",
+    "categorie": "entreprise",
+    "image": "leporello-lmmt-textura-2023-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [
+      "Édition 2023 du dépliant qui accompagne la visite de Textura, l’entité de la coopérative Démarche qui collecte, trie et revalorise les textiles.",
+      "D’un côté, un plan de la halle trace le parcours. De l’autre, sept étapes numérotées, de l’accueil aux ressources humaines, présentent les métiers et les compétences développées. Le vert de Textura colore les photos, les titres et le fil qui relie les étapes."
+    ],
+    "roles": [],
+    "lien": null
+  },
+  {
     "slug": "vente-vintage-chez-ateapic",
     "titre": "Vente Vintage chez Ateapic",
     "type": "Communication",
