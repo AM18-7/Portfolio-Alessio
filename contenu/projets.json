@@ -736,11 +736,14 @@
     "type": "Flyer",
     "annee": "2024",
     "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
+    "image": "flyer-offre-commerciale-b2b-1.jpg",
+    "galerie": [
+      "flyer-offre-commerciale-b2b-2.jpg"
+    ],
     "videos": [],
     "textes": [
-      "Flyer qui présente aux entreprises l’offre commerciale de Textura, l’entité de la coopérative Démarche dédiée à la collecte, au tri et à la revalorisation des textiles dans le canton de Vaud."
+      "Flyer qui présente aux entreprises les formations sur mesure de DFC (Démarche Formation-Conseil) : leadership, communication, feedback et gestion d’équipe.",
+      "À l’intérieur, les avantages sont résumés par des pictogrammes et les trois formules se comparent d’un coup d’œil. Une photo de réunion et le vert de DFC animent la couverture."
     ],
     "roles": [],
     "lien": null
