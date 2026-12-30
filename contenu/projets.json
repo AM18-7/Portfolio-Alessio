@@ -15,7 +15,8 @@
     ],
     "videos": [],
     "textes": [
-      "Mise en scène en 3D d’une exposition automobile imaginaire : mur de voitures, podium lumineux, emballages géants et jeux de reflets, avec des silhouettes de visiteurs pour donner l’échelle."
+      "Conception d’une exposition automobile imaginaire en 3D : un mur de voitures de collection, un podium lumineux, des emballages de jouets géants et un tunnel de lumière. Des silhouettes de visiteurs donnent l’échelle de chaque espace.",
+      "Les décors, les éclairages et la mise en scène ont été réalisés dans Cinema 4D. Les voitures et les personnages sont des modèles trouvés sur Sketchfab."
     ],
     "roles": [],
     "lien": null
@@ -30,7 +31,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Projet 3D autour d’un même plan décliné en trois ambiances."
+      "Projet 3D construit autour de l’univers de la course, avec trois ambiances qui se suivent : la foule, le stress avant le départ et la vitesse.",
+      "La consigne demandait de tout montrer en un seul plan. Le projet s’en écarte et préfère plusieurs plans, pour donner à chaque ambiance son propre rythme."
     ],
     "roles": [],
     "lien": null
@@ -54,7 +56,8 @@
       }
     ],
     "textes": [
-      "Travaux réalisés pendant le cours interentreprise de 3D : une boîte surprise animée, une table de billard et une île low poly peuplée de créatures géantes."
+      "Quatre jours de cours interentreprise consacrés à la 3D, avec trois exercices. Le premier est l’animation d’une boîte qui s’ouvre et laisse s’envoler des ballons. Le deuxième, une table de billard, demandait de recréer des textures et des lumières réalistes.",
+      "Le dernier exercice était libre : une île low poly peuplée de créatures géantes, composée avec des objets trouvés sur Sketchfab."
     ],
     "roles": [],
     "lien": null
@@ -74,22 +77,8 @@
       }
     ],
     "textes": [
-      "Site d’une seule page consacré au pilote de Formule 1 Fernando Alonso, aux couleurs de son écurie et avec son numéro 14 en vedette."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "poster-interactif",
-    "titre": "Poster interactif",
-    "type": "Poster",
-    "annee": "2025",
-    "categorie": "eracom",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Création d’un poster interactif dans le cadre de la formation à l’Eracom."
+      "Maquette d’un site d’une seule page consacré à Fernando Alonso, un pilote de Formule 1 choisi par passion. La page reprend le vert de son écurie et met en avant son numéro 14.",
+      "Le design a été entièrement réalisé dans Figma, de la mise en page à la présentation animée sur ordinateur."
     ],
     "roles": [],
     "lien": null
@@ -104,7 +93,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Exercice d’intégration web : partir d’une maquette de site sur la randonnée en montagne et la traduire en page codée."
+      "Exercice d’intégration web : choisir un site dans une liste et le reproduire fidèlement en écrivant soi-même le code, en HTML et CSS.",
+      "La page choisie parle de randonnée en montagne. Elle alterne textes et photos sur un fond sombre, sous une grande image d’ouverture."
     ],
     "roles": [],
     "lien": null
@@ -124,7 +114,8 @@
       }
     ],
     "textes": [
-      "Animation du logo de l’AC Milan : les formes et les couleurs du club se dessinent progressivement sur fond noir."
+      "Animation du logo de l’AC Milan, le club de cœur d’Alessio. Les formes se dessinent une à une sur fond noir jusqu’à composer l’écusson.",
+      "Le logo a d’abord été redessiné à la main dans Illustrator, puis animé dans After Effects."
     ],
     "roles": [],
     "lien": null
@@ -142,7 +133,8 @@
     ],
     "videos": [],
     "textes": [
-      "Série de natures mortes florales en lumière naturelle, qui joue sur les textures, les ombres et les couleurs vives des fleurs sur un papier froissé."
+      "Série de natures mortes réalisée en groupe de trois dans la cour de l’Eracom. Des fleurs et des feuillages sont mis en scène sur un papier froissé.",
+      "La lumière du jour fait ressortir les textures, les ombres et les couleurs vives des fleurs."
     ],
     "roles": [],
     "lien": null
@@ -159,7 +151,8 @@
     ],
     "videos": [],
     "textes": [
-      "Packshots d’un objectif photo en lumière sombre, avec un fond coloré rouge puis bleu pour faire ressortir la silhouette du produit."
+      "Exercice de packshot sur un sujet libre, réalisé en groupe. Le choix s’est porté sur des objectifs photo.",
+      "Des gélatines de couleur placées devant les éclairages donnent un fond rouge ou bleu, qui détache la silhouette sombre du produit."
     ],
     "roles": [],
     "lien": null
@@ -174,7 +167,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Exercice de montage vidéo réalisé pendant la formation à l’Eracom."
+      "Exercice de montage réalisé dans Premiere Pro, à partir d’images fournies par l’enseignant. La vidéo suit la descente d’un homme à vélo.",
+      "Le travail portait sur le choix des plans, leur ordre et le rythme de la séquence."
     ],
     "roles": [],
     "lien": null
@@ -189,7 +183,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Photomontage façon papier déchiré : un bouquet de roses rouges remplace le haut d’un portrait sur fond bleu."
+      "Photomontage sur le thème des fleurs : un bouquet de roses rouges remplace le haut d’un portrait, avec un effet de papier déchiré entre les deux images.",
+      "Les photos de fleurs étaient fournies par l’enseignant et le portrait vient d’une banque d’images. Les tons bleus de l’ensemble font ressortir le rouge des roses."
     ],
     "roles": [],
     "lien": null
@@ -207,7 +202,8 @@
     ],
     "videos": [],
     "textes": [
-      "Maquette de site pour le Zinéma, cinéma d’art lausannois. L’interface reprend l’univers de la salle obscure, avec le programme par jour et une fiche pour chaque film."
+      "Exercice de webdesign autour du Zinéma, un cinéma d’art lausannois. La maquette, réalisée dans Figma, plonge le visiteur dans une salle obscure, avec ses fauteuils rouges et ses bandes de pellicule.",
+      "Le programme se consulte jour par jour. Chaque film a sa fiche, avec un résumé, les horaires des séances et l’achat de billets."
     ],
     "roles": [],
     "lien": null
@@ -229,67 +225,8 @@
     ],
     "videos": [],
     "textes": [
-      "Maquette d’une application mobile pour découvrir des œuvres de land art : recherche et filtres, carte, fiche détaillée, avis et favoris."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "formulaire-quiz-forum-hes",
-    "titre": "Formulaire quiz Forum HES",
-    "type": "Formulaire",
-    "annee": "2026",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Formulaire de quiz créé pour le Forum HES."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "signaletique-textura-totem-et-banniere-crissier",
-    "titre": "Signalétique Textura : Totem et bannière Crissier",
-    "type": "Signalétique",
-    "annee": "2026",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Totem et bannière pour signaler Textura à Crissier."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "signaletique-accueil-demarche-lion-d-or",
-    "titre": "Signalétique accueil Démarche Lion d'Or",
-    "type": "Signalétique",
-    "annee": "2026",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Signalétique pour l’accueil de Démarche au Lion d’Or."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "affiches-spectacles-scenicprod-2007-2026",
-    "titre": "Affiches Spectacles ScenicProd 2007-2026",
-    "type": "Affiche",
-    "annee": "2026",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Travail autour des affiches des spectacles de ScenicProd, de 2007 à 2026."
+      "Maquette d’une application mobile qui permet de découvrir des œuvres de land art. On peut les chercher par artiste, matériau, canton ou année, ou les situer sur une carte.",
+      "Chaque œuvre a sa fiche, avec des photos, un texte et des avis, et peut être ajoutée aux favoris. L’ensemble des écrans a été dessiné dans Figma."
     ],
     "roles": [],
     "lien": null
@@ -304,7 +241,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Capsule vidéo dans les coulisses de ScenicProd, mesure de transition pour jeunes adultes."
+      "Capsule vidéo dans les coulisses de la création d’« Indésirables », un spectacle de ScenicProd mis en scène par Bastian Verdina.",
+      "ScenicProd est une mesure de transition de la coopérative Démarche, qui accompagne des jeunes adultes vers la vie professionnelle."
     ],
     "roles": [],
     "lien": null
@@ -321,7 +259,8 @@
     ],
     "videos": [],
     "textes": [
-      "Mise en page de l’attestation de participation remise à la fin des formations RiseUp, dans l’identité verte de DFC."
+      "Mise en page de l’attestation remise aux personnes qui ont suivi une formation sur Rise Up, la plateforme de formation numérique utilisée par la coopérative Démarche.",
+      "Le document reprend l’identité verte de DFC (Démarche Formation-Conseil) et présente clairement les objectifs, le contenu et la durée de la formation."
     ],
     "roles": [],
     "lien": null
@@ -332,11 +271,17 @@
     "type": "Carte de vœux",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
+    "image": "carte-de-voeux-2025-video.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "swn1yN8GBtI",
+        "apercu": "carte-de-voeux-2025-video.jpg"
+      }
+    ],
     "textes": [
-      "Création de la carte de vœux 2025 de l’entreprise."
+      "Chaque fin d’année, la coopérative Démarche présente ses vœux sous une forme originale, carte artisanale ou vidéo, qui met en valeur ses ateliers et ses bénéficiaires.",
+      "Pour 2025, les vœux prennent la forme d’une vidéo animée, où des portraits aux couleurs de la coopérative défilent à l’écran."
     ],
     "roles": [],
     "lien": null
@@ -353,10 +298,11 @@
     ],
     "videos": [],
     "textes": [
-      "Site de ScenicProd, mesure de transition qui vise l’insertion professionnelle de jeunes adultes. Il présente la mesure, les ateliers et les spectacles, sur ordinateur et mobile."
+      "Site de ScenicProd, une mesure de transition de la coopérative Démarche qui accompagne des jeunes adultes vers la vie professionnelle. Il présente la mesure, les ateliers et les spectacles.",
+      "Le projet va de la création de la maquette à la construction du site dans Elementor, complétée par un peu de code."
     ],
     "roles": [],
-    "lien": null
+    "lien": "https://scenicprod.ch/"
   },
   {
     "slug": "session-photo-masterclass-ehl-a-l-union",
@@ -368,7 +314,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Reportage photo d’une masterclass EHL à l’Union : préparation en cuisine, dressage des assiettes, service et moments partagés avec les invités."
+      "Reportage photo d’une masterclass EHL à l’Hôtel-Restaurant de l’Union, à Épalinges, l’entreprise d’insertion de la coopérative Démarche dédiée à l’hôtellerie et à la restauration.",
+      "Les images suivent l’événement de la préparation en cuisine au dressage des assiettes, puis en salle avec les invités."
     ],
     "roles": [],
     "lien": null
@@ -379,11 +326,17 @@
     "type": "Vidéo",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
+    "image": "video-star3-video.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "RcIJC-rCLTs",
+        "apercu": "video-star3-video.jpg"
+      }
+    ],
     "textes": [
-      "Vidéo réalisée pour Star3."
+      "Vidéo consacrée à STAR3, un projet franco-suisse du programme Interreg codirigé par la coopérative Démarche.",
+      "STAR3 veut créer des filières locales pour trier, réparer et recycler les textiles et les plastiques qui ne peuvent pas être réutilisés. La vidéo aborde le sujet à travers des interviews dans la rue."
     ],
     "roles": [],
     "lien": null
@@ -398,7 +351,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Teaser vidéo de Star3, pensé pour les réseaux sociaux de Démarche."
+      "Teaser de la vidéo STAR3, un projet franco-suisse consacré au tri, à la réparation et au recyclage des textiles et des plastiques.",
+      "Il a été publié sur les comptes Instagram, Facebook et LinkedIn de la coopérative Démarche."
     ],
     "roles": [],
     "lien": null
@@ -413,22 +367,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Photos du lancement de Court-Circuit 2025, entre portraits, tenues et ambiance de l’événement."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "interview-job-coach-marie-gottignies",
-    "titre": "Interview Job Coach Marie Gottignies",
-    "type": "Interview",
-    "annee": "2025",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Interview vidéo de Marie Gottignies, job coach."
+      "Reportage photo du lancement de Court-Circuit, une marque créée par la coopérative Démarche et Ateapic, son enseigne de friperies et de location de costumes.",
+      "Portraits, tenues et moments d’ambiance racontent l’événement."
     ],
     "roles": [],
     "lien": null
@@ -443,7 +383,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Reportage photo d’un atelier d’arts martiaux, au plus près des gestes et des échanges entre participants."
+      "Reportage photo d’un atelier d’arts martiaux organisé par ProJet pour des jeunes.",
+      "Les images se concentrent sur les gestes, les postures et les échanges entre l’instructeur et les participants."
     ],
     "roles": [],
     "lien": null
@@ -458,7 +399,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Roll-up de présentation de SemoLac, qui accompagne des jeunes dans leur recherche d’apprentissage ou de formation. Message court, pictogrammes et QR code pour aller plus loin."
+      "Roll-up de présentation de SemoLac, le Semestre de motivation de La Côte, basé à Nyon et rattaché à la coopérative Démarche. Il accompagne des jeunes dans leur recherche d’apprentissage ou de formation.",
+      "Un message court, trois pictogrammes et un QR code permettent de comprendre l’essentiel en quelques secondes."
     ],
     "roles": [],
     "lien": null
@@ -473,7 +415,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Reportage photo de la masterclass de juin à l’Union : cuisine, service et repas en extérieur."
+      "Reportage photo de la masterclass de juin à l’Hôtel-Restaurant de l’Union, l’entreprise d’insertion de la coopérative Démarche située à Épalinges.",
+      "Les images vont de la cuisine au service, jusqu’au repas partagé en extérieur, avec une attention particulière aux gestes et aux détails."
     ],
     "roles": [],
     "lien": null
@@ -488,52 +431,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Shooting photo de vélos Styyle en mouvement et à l’arrêt, en ville et dans la nature."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "photos-collaborateurs-demarche-juillet-2025",
-    "titre": "Photos collaborateurs Démarche Juillet 2025",
-    "type": "Photographie",
-    "annee": "2025",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Photos des collaboratrices et collaborateurs de Démarche, réalisées en juillet 2025."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "capsule-video-marion-demierre",
-    "titre": "Capsule vidéo Marion Demierre",
-    "type": "Vidéo",
-    "annee": "2025",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Capsule vidéo consacrée à Marion Demierre."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "carte-de-voeux-2026",
-    "titre": "Carte de vœux 2026",
-    "type": "Carte de vœux",
-    "annee": "2025",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Création de la carte de vœux 2026 de l’entreprise."
+      "Shooting photo pour Styyle, qui répare, restaure et vend des vélos à Yverdon et à Grandson.",
+      "Les vélos sont photographiés à l’arrêt et en mouvement, en ville, au bord de l’eau et dans la nature, pour les montrer dans leur usage de tous les jours."
     ],
     "roles": [],
     "lien": null
@@ -555,10 +454,11 @@
     ],
     "videos": [],
     "textes": [
-      "Site de ProJet, entité de la coopérative Démarche à Nyon qui accompagne jeunes et adultes vers l’emploi. Il présente les mesures d’insertion, les prestations et un formulaire de contact."
+      "Site de ProJet, l’entité de la coopérative Démarche qui accompagne à Nyon des jeunes et des adultes vers l’emploi. Il présente les mesures d’insertion, les prestations proposées au public et un formulaire de contact.",
+      "Le projet va de la création de la maquette à la construction du site dans Elementor, complétée par un peu de code."
     ],
     "roles": [],
-    "lien": null
+    "lien": "https://projet-demarche.ch/"
   },
   {
     "slug": "affichage-sga-masterclass-olivier-lejeune-2025",
@@ -570,7 +470,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Affichage SGA pour annoncer la masterclass d’Olivier Lejeune en 2025."
+      "Affiche pour la masterclass d’Olivier Lejeune, diffusée sur le réseau d’affichage SGA en 2025.",
+      "Elle était visible à la place de l’Europe, au Flon, un lieu de grand passage au centre de Lausanne."
     ],
     "roles": [],
     "lien": null
@@ -585,7 +486,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Mise en place d’une médiathèque interne avec Immich, un outil libre pour classer et retrouver photos et vidéos."
+      "Organisation d’une médiathèque commune avec Immich, pour réunir toutes les photos et vidéos de l’équipe dans un seul outil.",
+      "Le travail a consisté à trier, ajouter et renommer plus de cinq ans d’images, afin que chacun retrouve rapidement ce qu’il cherche."
     ],
     "roles": [],
     "lien": null
@@ -596,11 +498,17 @@
     "type": "Vidéo",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
+    "image": "capsules-videos-du-conseil-de-direction-video.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "z1YFgRR93hk",
+        "apercu": "capsules-videos-du-conseil-de-direction-video.jpg"
+      }
+    ],
     "textes": [
-      "Série de capsules vidéo avec le conseil de direction."
+      "Capsules vidéo sur l’esprit de la coopérative Démarche, raconté par les membres de son conseil de direction.",
+      "Les intervenants sont filmés face à face, dans un cadre simple et une ambiance détendue."
     ],
     "roles": [],
     "lien": null
@@ -615,22 +523,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Reportage photo de la Mesure 360 consacrée à la gamification."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "jubile-de-karen-ohnmacht",
-    "titre": "Jubilé de Karen Ohnmacht",
-    "type": "Événement",
-    "annee": "2025",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Réalisation pour le jubilé de Karen Ohnmacht."
+      "Reportage photo d’un atelier de gamification de la Mesure 360, pendant lequel les participants ont créé un jeu vidéo avec des Lego.",
+      "Une activité ludique, qui mêle construction en briques et création numérique."
     ],
     "roles": [],
     "lien": null
@@ -649,7 +543,8 @@
     ],
     "videos": [],
     "textes": [
-      "Concept visuel des 5 ans de l’hôtel-restaurant L’Union : logo anniversaire, invitation, panneaux retraçant l’histoire du lieu et affiche du menu spécial."
+      "Concept visuel pour les 5 ans de l’Hôtel-Restaurant de l’Union, à Épalinges, l’entreprise d’insertion de la coopérative Démarche dédiée à l’hôtellerie et à la restauration.",
+      "Il réunit un logo anniversaire, une invitation, des panneaux qui racontent l’histoire du lieu et l’affiche d’un menu spécial."
     ],
     "roles": [],
     "lien": null
@@ -666,7 +561,8 @@
     ],
     "videos": [],
     "textes": [
-      "Dépliant qui guide la visite de Textura : plan du site, étapes numérotées et présentation des secteurs d’activité."
+      "Dépliant qui accompagne la visite de Textura, l’entité de la coopérative Démarche qui collecte, trie et revalorise les textiles dans le canton de Vaud.",
+      "Un plan et des étapes numérotées guident le visiteur d’un secteur à l’autre, avec une courte présentation de chaque activité."
     ],
     "roles": [],
     "lien": null
@@ -683,7 +579,8 @@
     ],
     "videos": [],
     "textes": [
-      "Dépliant qui guide la visite d’Eco & Home : plans des lieux, étapes numérotées et présentation des secteurs d’activité."
+      "Dépliant qui accompagne la visite d’Eco & Home, l’entité de la coopérative Démarche qui collecte, revalorise et vend du mobilier et des objets de seconde main dans le Chablais vaudois.",
+      "Les plans des lieux et les étapes numérotées guident le visiteur, avec une courte présentation de chaque activité."
     ],
     "roles": [],
     "lien": null
@@ -735,21 +632,6 @@
     "lien": null
   },
   {
-    "slug": "campagne-role",
-    "titre": "Campagne Rôle",
-    "type": "Campagne",
-    "annee": "2024",
-    "categorie": "entreprise",
-    "image": "campagne-role-1.jpg",
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Campagne Rôle, avec une vidéo illustrée où chaque rôle devient une pièce de puzzle."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
     "slug": "charte-de-conduite-dfc",
     "titre": "Charte de Conduite DFC",
     "type": "Print",
@@ -759,7 +641,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Mise en page de la charte de conduite de DFC : chaque règle est résumée par un pictogramme et une phrase courte."
+      "Mise en page de la charte de conduite destinée aux participants de DFC (Démarche Formation-Conseil), l’entité de la coopérative Démarche spécialisée dans la formation continue et le coaching.",
+      "Chaque règle tient en une phrase et un pictogramme, pour être lue et comprise d’un coup d’œil."
     ],
     "roles": [],
     "lien": null
@@ -774,7 +657,7 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Flyer présentant une offre commerciale destinée aux entreprises."
+      "Flyer qui présente aux entreprises l’offre commerciale de Textura, l’entité de la coopérative Démarche dédiée à la collecte, au tri et à la revalorisation des textiles dans le canton de Vaud."
     ],
     "roles": [],
     "lien": null
@@ -792,7 +675,8 @@
     ],
     "videos": [],
     "textes": [
-      "Flyer pour Connexion Ressources, qui encourage les entreprises à engager des personnes titulaires d’un permis S."
+      "Flyer pour Connexion-Ressources, l’entité de la coopérative Démarche dédiée au job coaching, au bilan de compétences et au placement professionnel.",
+      "Il s’adresse aux entreprises et les encourage à engager des personnes titulaires d’un permis S. Le recto porte le message principal, le verso détaille les avantages et les contacts."
     ],
     "roles": [],
     "lien": null
@@ -810,14 +694,15 @@
     ],
     "videos": [],
     "textes": [
-      "Signalétique commune à ScenicProd, Ateapic et Textura : vitrophanie, autocollants et flèches d’orientation."
+      "Signalétique du bâtiment de la rue de l’Industrie, à Lausanne, où se trouvent ScenicProd, Ateapic et Textura.",
+      "Elle comprend une vitrophanie pour l’entrée, des autocollants et des flèches d’orientation, dans une palette réduite au noir, au blanc et au rouge."
     ],
     "roles": [],
     "lien": null
   },
   {
     "slug": "interview-lucille-nicolier",
-    "titre": "Interview Lucille Nicolier",
+    "titre": "Interview Lucile Nicolier",
     "type": "Interview",
     "annee": "2024",
     "categorie": "entreprise",
@@ -825,26 +710,15 @@
     "galerie": [
       "interview-lucille-nicolier-2.jpg"
     ],
-    "videos": [],
-    "textes": [
-      "Interview filmée de Lucille Nicolier, en plan large et en plan serré."
+    "videos": [
+      {
+        "youtube": "nzcNoPh4BeM",
+        "apercu": "interview-lucille-nicolier-video.jpg"
+      }
     ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "video-roles-les-specialistes",
-    "titre": "Vidéo rôles : Les Spécialistes",
-    "type": "Vidéo",
-    "annee": "2024",
-    "categorie": "entreprise",
-    "image": "video-roles-les-specialistes-1.jpg",
-    "galerie": [
-      "video-roles-les-specialistes-2.jpg"
-    ],
-    "videos": [],
     "textes": [
-      "Vidéo de portraits face caméra consacrée au rôle des spécialistes."
+      "Interview filmée de Lucile Nicolier, réalisée pour célébrer les jubilaires de la coopérative Démarche. Elle a travaillé plus de dix ans chez Connexion-Ressources, l’entité dédiée au job coaching.",
+      "L’entretien alterne plan large et plan serré, dans un décor chaleureux et une lumière douce."
     ],
     "roles": [],
     "lien": null
@@ -859,7 +733,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Reportage photo de l’édition 2024 de la masterclass EHL à l’Union, des cuisines à la salle."
+      "Reportage photo de l’édition 2024 de la masterclass EHL à l’Hôtel-Restaurant de l’Union, l’entreprise d’insertion de la coopérative Démarche située à Épalinges.",
+      "Les photos montrent les gestes en cuisine, les prises de parole, les tables dressées et les échanges avec les invités."
     ],
     "roles": [],
     "lien": null
@@ -874,7 +749,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Affiche pour la vente vintage d’Ateapic à Yverdon, avec une typographie et des couleurs inspirées du rétro."
+      "Communication pour une vente vintage à Yverdon, organisée par Ateapic, l’enseigne de friperies et de location de costumes de la coopérative Démarche.",
+      "L’affiche, déclinée en plusieurs tailles, s’inspire du rétro avec ses rayons colorés et sa typographie arrondie."
     ],
     "roles": [],
     "lien": null
@@ -889,7 +765,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Flyer de recrutement de bénévoles pour Démarche, avec les profils recherchés, les lieux et les contacts."
+      "Flyer de recrutement de bénévoles pour la coopérative Démarche, une société à but non lucratif reconnue d’utilité publique.",
+      "Il décrit les profils recherchés, comme la vente chez Ateapic, la retouche photo ou le tri de textiles, avec les lieux et les contacts."
     ],
     "roles": [],
     "lien": null
@@ -906,7 +783,8 @@
     ],
     "videos": [],
     "textes": [
-      "Dépliant de Textura destiné aux communes et partenaires privés, qui explique la collecte et le parcours des textiles."
+      "Dépliant de Textura destiné aux communes et aux partenaires privés, pour les inviter à lui confier la gestion de leurs textiles.",
+      "Un schéma montre le parcours des vêtements après la collecte. Trois points résument ensuite les bénéfices de la démarche."
     ],
     "roles": [],
     "lien": null
@@ -921,7 +799,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Flocage d’un véhicule de Textura, avec le logo sur fond vert bien visible sur le flanc blanc de la camionnette."
+      "Flocage d’un véhicule de Textura, l’entité de la coopérative Démarche qui collecte, trie et revalorise les textiles dans le canton de Vaud.",
+      "Le logo blanc sur fond vert se détache nettement sur le flanc de la camionnette, pour être reconnu même en circulation."
     ],
     "roles": [],
     "lien": null
@@ -936,22 +815,8 @@
     "galerie": [],
     "videos": [],
     "textes": [
-      "Affiche pour un atelier de couture de DFC consacré aux retouches et petites réparations, avec un QR code."
-    ],
-    "roles": [],
-    "lien": null
-  },
-  {
-    "slug": "capsules-video-vac",
-    "titre": "Capsules Vidéo VAC",
-    "type": "Vidéo",
-    "annee": "2023",
-    "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
-    "videos": [],
-    "textes": [
-      "Série de capsules vidéo réalisées pour VAC."
+      "Affiche pour un atelier pratique de couture consacré aux retouches et aux petites réparations, proposé par DFC (Démarche Formation-Conseil).",
+      "Une photo de l’atelier attire l’œil, puis le bandeau jaune donne la date et le thème. Un QR code mène aux informations complètes."
     ],
     "roles": [],
     "lien": null

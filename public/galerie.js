@@ -1,5 +1,27 @@
 // Galerie des pages de projet : flèches, miniatures, clavier et affichage en grand.
 // Sans JavaScript, les médias restent accessibles en faisant défiler la piste.
+
+// Vidéos YouTube : le lecteur ne se charge qu'au clic. Sans JavaScript, le lien ouvre YouTube.
+document.querySelectorAll("[data-youtube]").forEach((lien) => lien.addEventListener("click", (ev) => {
+  if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+  ev.preventDefault();
+  const lecteur = document.createElement("iframe");
+  lecteur.src = `https://www.youtube-nocookie.com/embed/${lien.dataset.youtube}?autoplay=1&rel=0`;
+  lecteur.title = lien.getAttribute("aria-label");
+  lecteur.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  lecteur.referrerPolicy = "strict-origin-when-cross-origin";
+  lecteur.allowFullscreen = true;
+  lecteur.lien = lien;
+  lien.replaceWith(lecteur);
+  lecteur.focus();
+}));
+// Remettre l'aperçu arrête la lecture
+const arreter = (vue) => {
+  vue.querySelector("video")?.pause();
+  const lecteur = vue.querySelector("iframe");
+  lecteur?.replaceWith(lecteur.lien);
+};
+
 const galerie = document.querySelector(".galerie");
 if (galerie) {
   const piste = galerie.querySelector(".piste");
@@ -10,7 +32,7 @@ if (galerie) {
   let actuel = 0;
 
   const marquer = (i) => {
-    if (i !== actuel) vues[actuel].querySelector("video")?.pause();
+    if (i !== actuel) arreter(vues[actuel]);
     actuel = i;
     compteur.textContent = `${i + 1} / ${vues.length}`;
     miniatures.forEach((m, j) => (j === i ? m.setAttribute("aria-current", "true") : m.removeAttribute("aria-current")));
@@ -38,7 +60,7 @@ if (galerie) {
   const grand = document.querySelector(".grand");
   const cadre = grand.querySelector(".grand-image");
   const image = cadre.querySelector("img");
-  const images = vues.map((v) => v.querySelector("img"));
+  const images = vues.map((v) => v.querySelector("button > img"));
   const montrer = (i) => {
     cadre.classList.remove("zoom");
     image.src = images[i].src;

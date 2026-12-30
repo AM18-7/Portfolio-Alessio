@@ -65,18 +65,21 @@ ${p.image ? `<img src="medias/${p.image}" alt="${e(p.titre)}" width="1200" heigh
 
 const pageProjet = (p) => {
   const medias = [
-    ...p.videos.map((v, i) => ({ vignette: v.apercu, video: v, nom: v.titre ? `${p.titre}, vidéo : ${v.titre}` : `${p.titre}, vidéo ${i + 1}` })),
+    ...p.videos.map((v, i) => ({ vignette: v.apercu, video: v, nom: v.titre ? `${p.titre}, vidéo : ${v.titre}` : `${p.titre}, vidéo${p.videos.length > 1 ? ` ${i + 1}` : ""}` })),
     // Ne répète pas l'image principale quand elle sert déjà d'aperçu à une vidéo
     ...(!p.image || p.videos.some((v) => v.apercu === p.image) ? [] : [p.image]).concat(p.galerie).map((f, i) => ({ vignette: f, nom: i || p.videos.length ? `${p.titre}, image ${i + 1}` : p.titre })),
   ];
-  const balise = (m, attributs = "") => m.video
+  const balise = (m, attributs = "") => m.video?.youtube
+    ? `<a class="youtube" href="https://www.youtube.com/watch?v=${m.video.youtube}" data-youtube="${m.video.youtube}" target="_blank" rel="noreferrer" aria-label="Lire : ${e(m.nom)}"${attributs}><img src="../medias/${m.video.apercu}" alt="" width="1280" height="720"></a>`
+    : m.video
     ? `<video src="../medias/${m.video.fichier}" poster="../medias/${m.video.apercu}" width="1200" height="675" controls playsinline preload="none" aria-label="${e(m.nom)}"${attributs}></video>`
     : `<img src="../medias/${m.vignette}" alt="${e(m.nom)}" width="1200" height="675"${attributs}>`;
   const fleche = (sens) => `<button class="fleche ${sens < 0 ? "gauche" : "droite"}" type="button" data-sens="${sens}" aria-label="${sens < 0 ? "Précédent" : "Suivant"}">${sens < 0 ? gauche : droite}</button>`;
+  const script = `<script type="module" src="../galerie.js"></script>`;
   const media = !medias.length
     ? `<div class="principal vide" aria-hidden="true"></div>`
     : medias.length === 1
-      ? balise(medias[0], ' class="principal"')
+      ? (medias[0].video?.youtube ? `<div class="principal">${balise(medias[0])}</div>${script}` : balise(medias[0], ' class="principal"'))
       : `<section class="galerie" aria-label="Galerie">
 <div class="scene">
 <ul class="piste">
@@ -94,7 +97,7 @@ ${medias.map((m, i) => `<button type="button"${i ? "" : ' aria-current="true"'} 
 ${fleche(-1)}${fleche(1)}
 <button class="fermer" type="button" aria-label="Fermer">${croix}</button>
 </dialog>
-<script type="module" src="../galerie.js"></script>`;
+${script}`;
   const textes = p.textes.length ? `<div class="textes">${p.textes.map((t) => `<p>${e(t)}</p>`).join("\n")}</div>` : "";
   const details = p.roles.length || p.lien
     ? `<div class="cote">${p.roles.length ? `<p class="discret">Mon rôle</p><ul class="roles">${p.roles.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}
