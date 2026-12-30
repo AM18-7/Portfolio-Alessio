@@ -326,12 +326,12 @@
     "type": "Vidéo",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "video-star3-video.jpg",
+    "image": "video-star3-couverture.jpg",
     "galerie": [],
     "videos": [
       {
         "youtube": "RcIJC-rCLTs",
-        "apercu": "video-star3-video.jpg"
+        "apercu": "video-star3-couverture.jpg"
       }
     ],
     "textes": [
