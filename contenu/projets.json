@@ -258,11 +258,16 @@
     "type": "Vidéo",
     "annee": "2026",
     "categorie": "entreprise",
-    "image": null,
+    "image": "capsule-video-coulisse-de-scenicprod-1.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "IFGc7KVZpN0",
+        "apercu": "capsule-video-coulisse-de-scenicprod-1.jpg"
+      }
+    ],
     "textes": [
-      "Capsule vidéo dans les coulisses de la création d’« Indésirables », un spectacle de ScenicProd mis en scène par Bastian Verdina.",
+      "Capsule vidéo dans les coulisses d’« (In)désirables », de la création à la scène, un spectacle de ScenicProd mis en scène par Bastian Verdina.",
       "ScenicProd est une mesure de transition de la coopérative Démarche, qui accompagne des jeunes adultes vers la vie professionnelle."
     ],
     "roles": [],
