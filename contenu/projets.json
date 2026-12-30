@@ -237,6 +237,22 @@
     "lien": null
   },
   {
+    "slug": "formulaire-quiz-forum-hes",
+    "titre": "Formulaire quiz Forum HES",
+    "type": "Formulaire",
+    "annee": "2026",
+    "categorie": "entreprise",
+    "image": "formulaire-quiz-forum-hes-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [
+      "Quiz d’orientation professionnelle créé pour le Forum HES, aux couleurs de la coopérative Démarche. Son titre : « Trouve ta voie dans l’accompagnement ! »",
+      "En huit questions à deux choix, le quiz propose à chacun un métier de l’accompagnement qui pourrait lui correspondre, comme éducateur ou éducatrice."
+    ],
+    "roles": [],
+    "lien": null
+  },
+  {
     "slug": "capsule-video-coulisse-de-scenicprod",
     "titre": "Capsule vidéo : Coulisse de ScenicProd",
     "type": "Vidéo",
@@ -510,7 +526,11 @@
     "categorie": "entreprise",
     "image": "mediatheque-immich-mockup-1.jpg",
     "galerie": [
-      "mediatheque-immich-mockup-2.jpg"
+      "mediatheque-immich-mockup-2.jpg",
+      "mediatheque-immich-1.jpg",
+      "mediatheque-immich-2.jpg",
+      "mediatheque-immich-3.jpg",
+      "mediatheque-immich-4.jpg"
     ],
     "videos": [],
     "textes": [
@@ -553,6 +573,25 @@
     "textes": [
       "Reportage photo d’un atelier de gamification de la Mesure 360, pendant lequel les participants ont créé un jeu vidéo avec des Lego.",
       "Une activité ludique, qui mêle construction en briques et création numérique."
+    ],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "jubile-de-karen-ohnmacht",
+    "titre": "Jubilé de Karen Ohnmacht",
+    "type": "Événement",
+    "annee": "2025",
+    "categorie": "entreprise",
+    "image": "jubile-de-karen-ohnmacht-1.jpg",
+    "galerie": [
+      "jubile-de-karen-ohnmacht-2.jpg",
+      "jubile-de-karen-ohnmacht-3.jpg"
+    ],
+    "videos": [],
+    "textes": [
+      "Série de visuels pour fêter les dix ans de Karen Ohnmacht chez Démarche, dans le cadre de « Célébrons nos jubilaires ! ».",
+      "Le premier visuel présente la jubilaire en portrait, les suivants reprennent ses réponses à quelques questions. Les formes ondulées, le dégradé du violet au bleu et un petit personnage dessiné relient l’ensemble."
     ],
     "roles": [],
     "lien": null
