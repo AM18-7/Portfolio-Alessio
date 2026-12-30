@@ -508,11 +508,9 @@
     "type": "Outil interne",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "mediatheque-immich-1.jpg",
+    "image": "mediatheque-immich-mockup-1.jpg",
     "galerie": [
-      "mediatheque-immich-2.jpg",
-      "mediatheque-immich-3.jpg",
-      "mediatheque-immich-4.jpg"
+      "mediatheque-immich-mockup-2.jpg"
     ],
     "videos": [],
     "textes": [
