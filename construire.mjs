@@ -13,6 +13,8 @@ const e = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;
 const nomComplet = `${site.prenom} ${site.nom}`;
 const icone = (d) => `<svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 const gauche = icone("m12 19-7-7 7-7M19 12H5");
+const droite = icone("M5 12h14M12 5l7 7-7 7");
+const croix = icone("M18 6 6 18M6 6l12 12");
 const hautDroite = icone("M7 7h10v10M7 17 17 7");
 // Le nom est dessiné en tracés vectoriels (Neue Machina), pour ne pas publier le fichier de police
 const traces = lire("contenu/nom.json");
@@ -62,14 +64,37 @@ ${p.image ? `<img src="medias/${p.image}" alt="${e(p.titre)}" width="1200" heigh
 </figure></a></li>`;
 
 const pageProjet = (p) => {
-  const media = p.videos.length
-    ? `<ul class="videos">${p.videos.map((v, i) => `<li><video src="../medias/${v.fichier}" poster="../medias/${v.apercu}" width="1200" height="675" controls playsinline preload="none" aria-label="${e(p.titre)}, vidéo ${i + 1}"></video></li>`).join("\n")}</ul>`
-    : p.image
-      ? `<img class="principal" src="../medias/${p.image}" alt="${e(p.titre)}" width="1200" height="675">`
-      : `<div class="principal vide" aria-hidden="true"></div>`;
-  const galerie = p.galerie.length
-    ? `<ul class="grille galerie">${p.galerie.map((g, i) => `<li><img src="../medias/${g}" alt="${e(p.titre)}, photo ${i + 2}" width="1200" height="675" loading="lazy"></li>`).join("\n")}</ul>`
-    : "";
+  const medias = [
+    ...p.videos.map((v, i) => ({ vignette: v.apercu, video: v, nom: `${p.titre}, vidéo ${i + 1}` })),
+    // L'image principale est l'aperçu de la vidéo quand il y en a une
+    ...(p.videos.length || !p.image ? [] : [p.image]).concat(p.galerie).map((f, i) => ({ vignette: f, nom: i || p.videos.length ? `${p.titre}, image ${i + 1}` : p.titre })),
+  ];
+  const balise = (m, attributs = "") => m.video
+    ? `<video src="../medias/${m.video.fichier}" poster="../medias/${m.video.apercu}" width="1200" height="675" controls playsinline preload="none" aria-label="${e(m.nom)}"${attributs}></video>`
+    : `<img src="../medias/${m.vignette}" alt="${e(m.nom)}" width="1200" height="675"${attributs}>`;
+  const fleche = (sens) => `<button class="fleche ${sens < 0 ? "gauche" : "droite"}" type="button" data-sens="${sens}" aria-label="${sens < 0 ? "Précédent" : "Suivant"}">${sens < 0 ? gauche : droite}</button>`;
+  const media = !medias.length
+    ? `<div class="principal vide" aria-hidden="true"></div>`
+    : medias.length === 1
+      ? balise(medias[0], ' class="principal"')
+      : `<section class="galerie" aria-label="Galerie">
+<div class="scene">
+<ul class="piste">
+${medias.map((m, i) => `<li>${m.video ? balise(m) : `<button type="button" aria-label="Agrandir : ${e(m.nom)}">${balise(m, i ? ' loading="lazy"' : "")}</button>`}</li>`).join("\n")}
+</ul>
+${fleche(-1)}${fleche(1)}
+<p class="compteur" aria-live="polite">1 / ${medias.length}</p>
+</div>
+<div class="miniatures">
+${medias.map((m, i) => `<button type="button"${i ? "" : ' aria-current="true"'} aria-label="Voir ${e(m.nom)}"${m.video ? ' class="film"' : ""}><img src="../medias/${m.vignette}" alt="" width="160" height="90" loading="lazy"></button>`).join("\n")}
+</div>
+</section>
+<dialog class="grand" aria-label="Image en grand">
+<div class="grand-image"><img alt=""></div>
+${fleche(-1)}${fleche(1)}
+<button class="fermer" type="button" aria-label="Fermer">${croix}</button>
+</dialog>
+<script type="module" src="../galerie.js"></script>`;
   const textes = p.textes.length ? `<div class="textes">${p.textes.map((t) => `<p>${e(t)}</p>`).join("\n")}</div>` : "";
   const details = p.roles.length || p.lien
     ? `<div class="cote">${p.roles.length ? `<p class="discret">Mon rôle</p><ul class="roles">${p.roles.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}
@@ -81,7 +106,6 @@ ${p.lien ? `<a class="lien" href="${e(p.lien)}" target="_blank" rel="noreferrer"
 <p class="meta"><span class="violet">${e(p.type)}</span><span class="discret">${e(p.annee)}</span></p>
 ${textes}
 ${media}
-${galerie}
 ${details}
 </main>`;
 };
