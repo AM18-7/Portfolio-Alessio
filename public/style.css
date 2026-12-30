@@ -40,7 +40,7 @@ img, video, svg { display: block; max-width: 100%; }
 .bouton { display: inline-flex; align-items: center; justify-content: center; padding: 1rem 2rem; border: 1px solid var(--trait); border-radius: 999px; font: 500 .875rem/1.25rem var(--mono); transition: color var(--transition), border-color var(--transition); }
 
 /* Cadre et en-tête */
-.cadre { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+.cadre { padding: 0 1.5rem; }
 .entete { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; row-gap: 1.5rem; padding-top: 2rem; border-bottom: 1px solid var(--trait); font: .875rem/1.25rem var(--mono); }
 .retour { display: inline-flex; align-items: center; gap: .5rem; color: var(--discret); font: .875rem/1.25rem var(--mono); transition: color var(--transition); }
 .entete .retour { justify-self: start; }
@@ -118,4 +118,9 @@ main.introuvable { padding: 5rem 0; }
   .details { grid-template-columns: minmax(0, 1fr) 14rem; gap: 4rem; padding-top: 4rem; }
   main.contact { padding: 6rem 0 8rem; }
   .contact .lien { font-size: 1.5rem; line-height: 2rem; }
+}
+
+/* Grands écrans : trois projets par ligne */
+@media (min-width: 80rem) {
+  .grille:not(.galerie) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
