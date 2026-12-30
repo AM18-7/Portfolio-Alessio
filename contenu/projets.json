@@ -701,9 +701,35 @@
       "clips-bonnes-pratiques-4.jpg",
       "clips-bonnes-pratiques-5.jpg"
     ],
-    "videos": [],
+    "videos": [
+      {
+        "fichier": "clips-bonnes-pratiques-video-1.mp4",
+        "apercu": "clips-bonnes-pratiques-video-1.jpg",
+        "titre": "Éteindre les lumières en sortant"
+      },
+      {
+        "fichier": "clips-bonnes-pratiques-video-2.mp4",
+        "apercu": "clips-bonnes-pratiques-video-2.jpg",
+        "titre": "Arrêt automatique des PC"
+      },
+      {
+        "fichier": "clips-bonnes-pratiques-video-3.mp4",
+        "apercu": "clips-bonnes-pratiques-video-3.jpg",
+        "titre": "Respirer un air plus sain"
+      },
+      {
+        "fichier": "clips-bonnes-pratiques-video-4.mp4",
+        "apercu": "clips-bonnes-pratiques-video-4.jpg",
+        "titre": "Ouvrir les fenêtres"
+      },
+      {
+        "fichier": "clips-bonnes-pratiques-video-5.mp4",
+        "apercu": "clips-bonnes-pratiques-video-5.jpg",
+        "titre": "Réduire les déchets"
+      }
+    ],
     "textes": [
-      "Clips animés sur les bonnes pratiques du quotidien au travail, avec des illustrations au trait simples et une touche de violet."
+      "Clips animés de quelques secondes qui rappellent les bonnes pratiques du quotidien au travail : éteindre les lumières en sortant, programmer l’arrêt des ordinateurs, aérer les locaux ou réutiliser sa bouteille. Chaque geste tient en une seule scène, sans texte, avec des illustrations au trait et une touche de violet."
     ],
     "roles": [],
     "lien": null

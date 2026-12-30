@@ -65,9 +65,9 @@ ${p.image ? `<img src="medias/${p.image}" alt="${e(p.titre)}" width="1200" heigh
 
 const pageProjet = (p) => {
   const medias = [
-    ...p.videos.map((v, i) => ({ vignette: v.apercu, video: v, nom: `${p.titre}, vidéo ${i + 1}` })),
-    // L'image principale est l'aperçu de la vidéo quand il y en a une
-    ...(p.videos.length || !p.image ? [] : [p.image]).concat(p.galerie).map((f, i) => ({ vignette: f, nom: i || p.videos.length ? `${p.titre}, image ${i + 1}` : p.titre })),
+    ...p.videos.map((v, i) => ({ vignette: v.apercu, video: v, nom: v.titre ? `${p.titre}, vidéo : ${v.titre}` : `${p.titre}, vidéo ${i + 1}` })),
+    // Ne répète pas l'image principale quand elle sert déjà d'aperçu à une vidéo
+    ...(!p.image || p.videos.some((v) => v.apercu === p.image) ? [] : [p.image]).concat(p.galerie).map((f, i) => ({ vignette: f, nom: i || p.videos.length ? `${p.titre}, image ${i + 1}` : p.titre })),
   ];
   const balise = (m, attributs = "") => m.video
     ? `<video src="../medias/${m.video.fichier}" poster="../medias/${m.video.apercu}" width="1200" height="675" controls playsinline preload="none" aria-label="${e(m.nom)}"${attributs}></video>`
