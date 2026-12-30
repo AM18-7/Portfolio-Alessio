@@ -104,8 +104,10 @@
     "type": "Site web",
     "annee": "2025",
     "categorie": "eracom",
-    "image": "mockup2code-1.jpeg",
-    "galerie": [],
+    "image": "mockup2code-mockup.jpg",
+    "galerie": [
+      "mockup2code-1.jpeg"
+    ],
     "videos": [],
     "textes": [
       "Exercice d’intégration web : choisir un site dans une liste et le reproduire fidèlement en écrivant soi-même le code, en HTML et CSS.",
@@ -215,8 +217,9 @@
     "type": "Site web",
     "annee": "2023",
     "categorie": "eracom",
-    "image": "site-web-zinema-1.jpg",
+    "image": "site-web-zinema-mockup.jpg",
     "galerie": [
+      "site-web-zinema-1.jpg",
       "site-web-zinema-2.jpg",
       "site-web-zinema-3.jpg"
     ],
