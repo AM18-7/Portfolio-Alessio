@@ -33,7 +33,7 @@ const document_ = ({ titre, description, r = "", corps }) => `<!DOCTYPE html>
 <meta property="og:title" content="${e(titre)}">
 <meta property="og:description" content="${e(description)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="${r}favicon.ico">
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="${r}style.css">
 </head>
 <body>
