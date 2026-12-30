@@ -471,11 +471,13 @@
     "type": "Affiche",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
+    "image": "affiche-masterclass-olivier-lejeune-1.jpg",
+    "galerie": [
+      "affiche-masterclass-olivier-lejeune-2.jpg"
+    ],
     "videos": [],
     "textes": [
-      "Affiche pour la masterclass d’Olivier Lejeune, diffusée sur le réseau d’affichage SGA en 2025.",
+      "Affiche pour la masterclass de communication donnée par Olivier Lejeune chez DFC, Démarche Formation Conseil, et diffusée sur le réseau d’affichage SGA en 2025.",
       "Elle était visible à la place de l’Europe, au Flon, un lieu de grand passage au centre de Lausanne."
     ],
     "roles": [],
