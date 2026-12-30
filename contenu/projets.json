@@ -105,12 +105,12 @@
     "type": "Animation",
     "annee": "2024",
     "categorie": "eracom",
-    "image": "animation-logo-ac-milan-1.jpg",
+    "image": "animation-logo-ac-milan-couverture.jpg",
     "galerie": [],
     "videos": [
       {
         "fichier": "animation-logo-ac-milan-1.mp4",
-        "apercu": "animation-logo-ac-milan-1.jpg"
+        "apercu": "animation-logo-ac-milan-couverture.jpg"
       }
     ],
     "textes": [
@@ -163,9 +163,14 @@
     "type": "Vidéo",
     "annee": "2023",
     "categorie": "eracom",
-    "image": null,
+    "image": "montage-video-1.jpg",
     "galerie": [],
-    "videos": [],
+    "videos": [
+      {
+        "fichier": "montage-video-1.mp4",
+        "apercu": "montage-video-1.jpg"
+      }
+    ],
     "textes": [
       "Exercice de montage réalisé dans Premiere Pro, à partir d’images fournies par l’enseignant. La vidéo suit la descente d’un homme à vélo.",
       "Le travail portait sur le choix des plans, leur ordre et le rythme de la séquence."
