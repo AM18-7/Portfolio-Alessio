@@ -34,7 +34,11 @@
     "annee": "2026",
     "categorie": "eracom",
     "image": "1shot3moods-1.jpg",
-    "galerie": [],
+    "galerie": [
+      "1shot3moods-2.jpg",
+      "1shot3moods-3.jpg",
+      "1shot3moods-4.jpg"
+    ],
     "videos": [
       {
         "fichier": "1shot3moods-1.mp4",
