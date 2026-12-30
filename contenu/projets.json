@@ -482,8 +482,12 @@
     "type": "Outil interne",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
-    "galerie": [],
+    "image": "mediatheque-immich-1.jpg",
+    "galerie": [
+      "mediatheque-immich-2.jpg",
+      "mediatheque-immich-3.jpg",
+      "mediatheque-immich-4.jpg"
+    ],
     "videos": [],
     "textes": [
       "Organisation d’une médiathèque commune avec Immich, pour réunir toutes les photos et vidéos de l’équipe dans un seul outil.",
