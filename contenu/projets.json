@@ -492,16 +492,17 @@
     "type": "Affiche",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "affiche-masterclass-olivier-lejeune-2.jpg",
-    "galerie": [],
+    "image": "affiche-masterclass-olivier-lejeune-mockup.jpg",
+    "galerie": [
+      "affiche-masterclass-olivier-lejeune-2.jpg"
+    ],
     "videos": [],
     "textes": [
       "Affiche pour la masterclass de communication donnée par Olivier Lejeune chez DFC, Démarche Formation Conseil, et diffusée sur le réseau d’affichage SGA en 2025.",
       "Elle était visible à la place de l’Europe, au Flon, un lieu de grand passage au centre de Lausanne."
     ],
     "roles": [],
-    "lien": null,
-    "vignette": "affiche-masterclass-olivier-lejeune-1.jpg"
+    "lien": null
   },
   {
     "slug": "affiche-atelier-cuisine-vegetarienne",
@@ -509,8 +510,9 @@
     "type": "Affiche",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "affiche-atelier-cuisine-vegetarienne-2.jpg",
+    "image": "affiche-atelier-cuisine-vegetarienne-mockup.jpg",
     "galerie": [
+      "affiche-atelier-cuisine-vegetarienne-2.jpg",
       "affiche-atelier-cuisine-vegetarienne-3.jpg"
     ],
     "videos": [],
@@ -519,8 +521,7 @@
       "Au recto, une photo occupe les deux tiers de la page, au-dessus d’un bandeau jaune qui donne le thème et la date. Le verso présente le menu, les informations pratiques et un QR code pour s’inscrire."
     ],
     "roles": [],
-    "lien": null,
-    "vignette": "affiche-atelier-cuisine-vegetarienne-1.jpg"
+    "lien": null
   },
   {
     "slug": "mediatheque-immich",
