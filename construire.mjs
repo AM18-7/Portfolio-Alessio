@@ -70,15 +70,16 @@ const pageProjet = (p) => {
   const galerie = p.galerie.length
     ? `<ul class="grille galerie">${p.galerie.map((g, i) => `<li><img src="../medias/${g}" alt="${e(p.titre)}, photo ${i + 2}" width="1200" height="675" loading="lazy"></li>`).join("\n")}</ul>`
     : "";
-  const details = p.textes.length || p.roles.length || p.lien
-    ? `<div class="details"><div class="textes">${p.textes.map((t) => `<p>${e(t)}</p>`).join("\n")}</div>
-<div class="cote">${p.roles.length ? `<p class="discret">Mon rôle</p><ul class="roles">${p.roles.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}
-${p.lien ? `<a class="lien" href="${e(p.lien)}" target="_blank" rel="noreferrer">Voir le projet${hautDroite}</a>` : ""}</div></div>`
+  const textes = p.textes.length ? `<div class="textes">${p.textes.map((t) => `<p>${e(t)}</p>`).join("\n")}</div>` : "";
+  const details = p.roles.length || p.lien
+    ? `<div class="cote">${p.roles.length ? `<p class="discret">Mon rôle</p><ul class="roles">${p.roles.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}
+${p.lien ? `<a class="lien" href="${e(p.lien)}" target="_blank" rel="noreferrer">Voir le projet${hautDroite}</a>` : ""}</div>`
     : "";
   return `<main class="page">
 <a class="retour" href="../projets-${p.categorie}.html">${gauche}${e(site.categories[p.categorie].titre)}</a>
 <h1 class="grand-titre">${e(p.titre)}<span class="violet">.</span></h1>
 <p class="meta"><span class="violet">${e(p.type)}</span><span class="discret">${e(p.annee)}</span></p>
+${textes}
 ${media}
 ${galerie}
 ${details}
@@ -122,7 +123,7 @@ ${projets.filter((p) => p.categorie === c).map(vignette).join("\n")}
 for (const p of projets)
   ecrire(`projets/${p.slug}.html`, {
     titre: `${p.titre} — ${nomComplet}`, r: "../",
-    description: `${p.type} — ${site.categories[p.categorie].menu}, ${p.annee}.`,
+    description: p.textes[0] ?? `${p.type} — ${site.categories[p.categorie].menu}, ${p.annee}.`,
     corps: cadre("../", p.categorie, pageProjet(p)),
   });
 ecrire("contact.html", {
