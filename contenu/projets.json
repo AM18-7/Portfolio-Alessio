@@ -464,7 +464,7 @@
     "type": "Site web",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "site-web-projet-1.jpg",
+    "image": "site-web-projet-mockup.jpg",
     "galerie": [
       "site-web-projet-2.jpg",
       "site-web-projet-3.jpg",
@@ -567,7 +567,7 @@
     "type": "Photographie",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": null,
+    "image": "session-photo-mesure-360-gamification-1.jpg",
     "galerie": [],
     "videos": [],
     "textes": [
@@ -710,6 +710,22 @@
     "textes": [
       "Mise en page de la charte de conduite destinée aux participants de DFC (Démarche Formation-Conseil), l’entité de la coopérative Démarche spécialisée dans la formation continue et le coaching.",
       "Chaque règle tient en une phrase et un pictogramme, pour être lue et comprise d’un coup d’œil."
+    ],
+    "roles": [],
+    "lien": null
+  },
+  {
+    "slug": "brochure-location-de-salles",
+    "titre": "Brochure location de salles",
+    "type": "Brochure",
+    "annee": "",
+    "categorie": "entreprise",
+    "image": "brochure-location-de-salles-1.jpg",
+    "galerie": [],
+    "videos": [],
+    "textes": [
+      "Brochure qui présente les salles à louer chez DFC (Démarche Formation-Conseil).",
+      "Pour chaque salle, une page réunit la surface, les équipements et le nombre de places selon la disposition, avec des pictogrammes. En face, une photo en noir et blanc laisse ressortir quelques touches de couleur. Le vert de DFC relie la couverture et les pages intérieures."
     ],
     "roles": [],
     "lien": null
