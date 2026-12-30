@@ -5,18 +5,24 @@
     "type": "Projet 3D",
     "annee": "2026",
     "categorie": "eracom",
-    "image": "exposition-1.jpeg",
+    "image": "exposition-couverture.jpg",
     "galerie": [
+      "exposition-1.jpeg",
       "exposition-2.jpg",
       "exposition-3.jpg",
       "exposition-4.jpg",
       "exposition-5.jpg",
       "exposition-6.jpg"
     ],
-    "videos": [],
+    "videos": [
+      {
+        "fichier": "exposition-video-1.mp4",
+        "apercu": "exposition-couverture.jpg"
+      }
+    ],
     "textes": [
       "Conception d’une exposition automobile imaginaire en 3D : un mur de voitures de collection, un podium lumineux, des emballages de jouets géants et un tunnel de lumière. Des silhouettes de visiteurs donnent l’échelle de chaque espace.",
-      "Les décors, les éclairages et la mise en scène ont été réalisés dans Cinema 4D. Les voitures et les personnages sont des modèles trouvés sur Sketchfab."
+      "Les décors, les éclairages et la mise en scène ont été réalisés dans Cinema 4D. Les voitures et les personnages sont des modèles trouvés sur Sketchfab. Une vidéo d’un peu plus d’une minute fait visiter l’ensemble."
     ],
     "roles": [],
     "lien": null
