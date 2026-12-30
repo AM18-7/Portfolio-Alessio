@@ -225,8 +225,9 @@
     "type": "Application",
     "annee": "2023",
     "categorie": "eracom",
-    "image": "app-swiss-land-art-1.jpg",
+    "image": "app-swiss-land-art-mockup.jpg",
     "galerie": [
+      "app-swiss-land-art-1.jpg",
       "app-swiss-land-art-2.png",
       "app-swiss-land-art-3.jpg",
       "app-swiss-land-art-4.jpg",
