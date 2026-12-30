@@ -59,7 +59,7 @@ ${main}
 };
 
 const vignette = (p, i) => `<li><a class="projet" href="projets/${p.slug}.html"><figure>
-${p.image ? `<img src="medias/${p.image}" alt="${e(p.titre)}" width="1200" height="675"${i < 2 ? "" : ' loading="lazy"'}>` : ""}
+${p.image ? `<img src="medias/${p.vignette ?? p.image}" alt="${e(p.titre)}" width="1200" height="675"${i < 2 ? "" : ' loading="lazy"'}>` : ""}
 <figcaption><p class="titre">${e(p.titre)}</p><p class="infos"><span class="violet">${e(p.type)}</span><span class="discret">${e(p.annee)}</span></p></figcaption>
 </figure></a></li>`;
 
@@ -79,7 +79,7 @@ const pageProjet = (p) => {
   const media = !medias.length
     ? `<div class="principal vide" aria-hidden="true"></div>`
     : medias.length === 1
-      ? (medias[0].video?.youtube ? `<div class="principal">${balise(medias[0])}</div>${script}` : balise(medias[0], ' class="principal"'))
+      ? (medias[0].video?.youtube ? `<div class="principal">${balise(medias[0])}</div>${script}` : balise(medias[0], ` class="principal${p.vignette ? " entiere" : ""}"`))
       : `<section class="galerie" aria-label="Galerie">
 <div class="scene">
 <ul class="piste">
@@ -119,7 +119,7 @@ for (const p of projets) {
   if (slugs.has(p.slug)) throw new Error(`Projet en double : ${p.slug}`);
   slugs.add(p.slug);
   if (!site.categories[p.categorie]) throw new Error(`Catégorie inconnue pour ${p.slug} : ${p.categorie}`);
-  for (const f of [p.image, ...p.galerie, ...p.videos.flatMap((v) => [v.fichier, v.apercu])])
+  for (const f of [p.image, p.vignette, ...p.galerie, ...p.videos.flatMap((v) => [v.fichier, v.apercu])])
     if (f && !existsSync(new URL(`public/medias/${f}`, racine))) throw new Error(`Fichier manquant pour ${p.slug} : public/medias/${f}`);
 }
 

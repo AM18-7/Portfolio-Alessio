@@ -13,6 +13,6 @@ Pour mettre en ligne : déposer le contenu de `dist/` chez n'importe quel héber
 
 Sur GitHub, chaque modification de la branche `main` republie le site automatiquement (GitHub Pages, source « GitHub Actions »).
 
-Pour ajouter des images à un projet, les copier dans `public/medias/` et mettre leur nom dans `image` (première image) et `galerie`.
+Pour ajouter des images à un projet, les copier dans `public/medias/` et mettre leur nom dans `image` (première image) et `galerie`. Pour une image verticale, `vignette` (facultatif) donne un recadrage 16:9 montré seulement dans la liste des projets.
 
 Vidéos : dans `videos`, mettre `fichier` et `apercu` pour un fichier de `public/medias/`, ou `youtube` (identifiant de la vidéo) et `apercu` pour une vidéo YouTube.
