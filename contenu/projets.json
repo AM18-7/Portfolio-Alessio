@@ -271,17 +271,17 @@
     "type": "Carte de vœux",
     "annee": "2025",
     "categorie": "entreprise",
-    "image": "carte-de-voeux-2025-video.jpg",
+    "image": "carte-de-voeux-2025-couverture.jpg",
     "galerie": [],
     "videos": [
       {
         "youtube": "swn1yN8GBtI",
-        "apercu": "carte-de-voeux-2025-video.jpg"
+        "apercu": "carte-de-voeux-2025-couverture.jpg"
       }
     ],
     "textes": [
       "Chaque fin d’année, la coopérative Démarche présente ses vœux sous une forme originale, carte artisanale ou vidéo, qui met en valeur ses ateliers et ses bénéficiaires.",
-      "Pour 2025, les vœux prennent la forme d’une vidéo animée, où des portraits aux couleurs de la coopérative défilent à l’écran."
+      "Pour 2025, les vœux prennent la forme d’une vidéo animée, où des portraits aux couleurs de la coopérative défilent à l’écran. Elle se termine sur un arbre dont chaque feuille représente une entité."
     ],
     "roles": [],
     "lien": null
